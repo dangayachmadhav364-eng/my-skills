@@ -1,362 +1,547 @@
 {
-  "total_skills": 51,
+  "total_skills": 52,
   "skills": [
     {
       "name": "brainstorming",
       "category": "Planning, Workflow & Architecture",
       "description": "Requirements discovery, approach comparison, and design approval before building.",
       "local_path": "skills/brainstorming/SKILL.md",
-      "upstream_repo": "https://github.com/obra/superpowers"
+      "credits": [
+        {
+          "label": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ]
     },
     {
       "name": "grill-me",
       "category": "Planning, Workflow & Architecture",
       "description": "Focused interview to stress-test a plan, design, feature, or decision before building.",
       "local_path": "skills/grill-me/SKILL.md",
-      "upstream_repo": "https://github.com/mattpocock/skills"
+      "credits": [
+        {
+          "label": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills"
+        }
+      ]
     },
     {
       "name": "domain-modeling",
       "category": "Planning, Workflow & Architecture",
       "description": "Build and sharpen ubiquitous language (GLOSSARY.md) and Architecture Decision Records (ADRs).",
       "local_path": "skills/domain-modeling/SKILL.md",
-      "upstream_repo": "https://github.com/mattpocock/skills"
+      "credits": [
+        {
+          "label": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills"
+        }
+      ]
     },
     {
       "name": "improve-codebase-architecture",
       "category": "Planning, Workflow & Architecture",
       "description": "Survey a codebase or system design for shallow modules, leaky abstractions, and deepening opportunities.",
       "local_path": "skills/improve-codebase-architecture/SKILL.md",
-      "upstream_repo": "https://github.com/mattpocock/skills"
+      "credits": [
+        {
+          "label": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills"
+        }
+      ]
     },
     {
       "name": "to-tickets",
       "category": "Planning, Workflow & Architecture",
       "description": "Break any plan, spec, or conversation into vertical tracer-bullet tickets with explicit blocking dependencies.",
       "local_path": "skills/to-tickets/SKILL.md",
-      "upstream_repo": "https://github.com/mattpocock/skills"
+      "credits": [
+        {
+          "label": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills"
+        }
+      ]
     },
     {
       "name": "writing-plans",
       "category": "Planning, Workflow & Architecture",
       "description": "Create detailed, bite-sized implementation plans from an approved design.",
       "local_path": "skills/writing-plans/SKILL.md",
-      "upstream_repo": "https://github.com/obra/superpowers"
+      "credits": [
+        {
+          "label": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ]
     },
     {
       "name": "executing-plans",
       "category": "Planning, Workflow & Architecture",
       "description": "Execute an implementation plan inline in the current session step by step.",
       "local_path": "skills/executing-plans/SKILL.md",
-      "upstream_repo": "https://github.com/obra/superpowers"
+      "credits": [
+        {
+          "label": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ]
     },
     {
       "name": "subagent-driven-development",
       "category": "Planning, Workflow & Architecture",
       "description": "Execute implementation plans by dispatching a fresh subagent per task with a review after each task.",
       "local_path": "skills/subagent-driven-development/SKILL.md",
-      "upstream_repo": "https://github.com/obra/superpowers"
+      "credits": [
+        {
+          "label": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ]
     },
     {
       "name": "dispatching-parallel-agents",
       "category": "Planning, Workflow & Architecture",
       "description": "Coordinate concurrent subagent workflows for 2 or more independent tasks without shared state.",
       "local_path": "skills/dispatching-parallel-agents/SKILL.md",
-      "upstream_repo": "https://github.com/obra/superpowers"
+      "credits": [
+        {
+          "label": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ]
     },
     {
       "name": "planning-with-files",
       "category": "Planning, Workflow & Architecture",
       "description": "Establish a crash-proof, persistent file-based planning and state-tracking loop using Markdown files.",
       "local_path": "skills/planning-with-files/SKILL.md",
-      "upstream_repo": null
+      "credits": []
     },
     {
       "name": "handoff",
       "category": "Planning, Workflow & Architecture",
       "description": "Create a crisp, self-contained session handoff document capturing current state, decisions, and next steps.",
       "local_path": "skills/handoff/SKILL.md",
-      "upstream_repo": "https://github.com/mattpocock/skills"
+      "credits": [
+        {
+          "label": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills"
+        }
+      ]
     },
     {
       "name": "retro",
       "category": "Planning, Workflow & Architecture",
       "description": "Run a post-session engineering retrospective to diagnose repeated friction and propose concrete guardrails.",
       "local_path": "skills/retro/SKILL.md",
-      "upstream_repo": "https://github.com/mattpocock/skills"
+      "credits": [
+        {
+          "label": "mattpocock/skills",
+          "url": "https://github.com/mattpocock/skills"
+        }
+      ]
     },
     {
       "name": "engineering",
       "category": "Software Engineering, Testing & Security",
       "description": "Comprehensive software engineering workflow suite covering architecture, code review, debugging, deployments, incidents, standups, tech debt, and testing.",
       "local_path": "skills/engineering/SKILL.md",
-      "upstream_repo": null
+      "credits": []
     },
     {
       "name": "senior-backend",
       "category": "Software Engineering, Testing & Security",
       "description": "Comprehensive backend development skill for Node.js, Express, Go, Python, Postgres, GraphQL, REST APIs, security, and performance.",
       "local_path": "skills/senior-backend/SKILL.md",
-      "upstream_repo": null
+      "credits": []
     },
     {
       "name": "test-driven-development",
       "category": "Software Engineering, Testing & Security",
       "description": "Enforce strict RED-GREEN-REFACTOR test-driven development when implementing any feature or bugfix.",
       "local_path": "skills/test-driven-development/SKILL.md",
-      "upstream_repo": "https://github.com/obra/superpowers"
+      "credits": [
+        {
+          "label": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ]
     },
     {
       "name": "systematic-debugging",
       "category": "Software Engineering, Testing & Security",
       "description": "Enforce a rigorous, hypothesis-driven debugging protocol with deterministic reproduction and regression tests.",
       "local_path": "skills/systematic-debugging/SKILL.md",
-      "upstream_repo": null
+      "credits": []
     },
     {
       "name": "verification-before-completion",
       "category": "Software Engineering, Testing & Security",
       "description": "Verify that work is actually complete and passing with fresh evidence before claiming success.",
       "local_path": "skills/verification-before-completion/SKILL.md",
-      "upstream_repo": "https://github.com/obra/superpowers"
+      "credits": [
+        {
+          "label": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ]
     },
     {
       "name": "code-reviewer",
       "category": "Software Engineering, Testing & Security",
       "description": "Diff-scoped code review hunting for real bugs, security issues, data loss, concurrency issues, and missing tests.",
       "local_path": "skills/code-reviewer/SKILL.md",
-      "upstream_repo": null
+      "credits": []
     },
     {
       "name": "requesting-code-review",
       "category": "Software Engineering, Testing & Security",
       "description": "Dispatch a code review when completing tasks, implementing major features, or before merging.",
       "local_path": "skills/requesting-code-review/SKILL.md",
-      "upstream_repo": "https://github.com/obra/superpowers"
+      "credits": [
+        {
+          "label": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ]
     },
     {
       "name": "receiving-code-review",
       "category": "Software Engineering, Testing & Security",
       "description": "Handle code review feedback with technical rigor and verification before implementing suggestions.",
       "local_path": "skills/receiving-code-review/SKILL.md",
-      "upstream_repo": "https://github.com/obra/superpowers"
+      "credits": [
+        {
+          "label": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ]
     },
     {
       "name": "using-git-worktrees",
       "category": "Software Engineering, Testing & Security",
       "description": "Create an isolated workspace on a new branch before starting feature work or executing implementation plans.",
       "local_path": "skills/using-git-worktrees/SKILL.md",
-      "upstream_repo": "https://github.com/obra/superpowers"
+      "credits": [
+        {
+          "label": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ]
     },
     {
       "name": "finishing-a-development-branch",
       "category": "Software Engineering, Testing & Security",
       "description": "Verify readiness, present integration options (merge, PR, or keep), and clean up the worktree.",
       "local_path": "skills/finishing-a-development-branch/SKILL.md",
-      "upstream_repo": "https://github.com/obra/superpowers"
+      "credits": [
+        {
+          "label": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ]
     },
     {
       "name": "webapp-testing",
       "category": "Software Engineering, Testing & Security",
       "description": "Toolkit for interacting with and testing local web applications using Playwright.",
       "local_path": "skills/webapp-testing/SKILL.md",
-      "upstream_repo": null
+      "credits": []
     },
     {
       "name": "graphify",
       "category": "Software Engineering, Testing & Security",
       "description": "Run an AST analysis pass over a codebase to map structural relationships, identify god nodes, and generate a local wiki.",
       "local_path": "skills/graphify/SKILL.md",
-      "upstream_repo": null
+      "credits": []
     },
     {
       "name": "propose-security-hardening",
       "category": "Software Engineering, Testing & Security",
       "description": "Develop evidence-backed structural security hardening proposals from vulnerability disclosures, audits, or source code.",
       "local_path": "skills/propose-security-hardening/SKILL.md",
-      "upstream_repo": "https://github.com/openai/plugins"
+      "credits": [
+        {
+          "label": "openai/plugins",
+          "url": "https://github.com/openai/plugins"
+        }
+      ]
     },
     {
       "name": "check-skills",
       "category": "Software Engineering, Testing & Security",
       "description": "Perform a read-only pre-install security review of agent skill files, bundles, or collections before installation.",
       "local_path": "skills/check-skills/SKILL.md",
-      "upstream_repo": "https://github.com/openai/plugins"
+      "credits": [
+        {
+          "label": "openai/plugins",
+          "url": "https://github.com/openai/plugins"
+        }
+      ]
     },
     {
       "name": "gemini-api-dev",
       "category": "Gemini & AI Development",
       "description": "Build apps with the Gemini API (Interactions API and Decisions API) using the official Python or JS/TS SDKs.",
       "local_path": "skills/gemini-api-dev/SKILL.md",
-      "upstream_repo": "https://github.com/google-gemini/gemini-skills"
+      "credits": [
+        {
+          "label": "google-gemini/gemini-skills",
+          "url": "https://github.com/google-gemini/gemini-skills"
+        }
+      ]
     },
     {
       "name": "gemini-api-cli",
       "category": "Gemini & AI Development",
       "description": "Call the Gemini API from the shell for text, media generation, transcription, and Deep Research.",
       "local_path": "skills/gemini-api-cli/SKILL.md",
-      "upstream_repo": "https://github.com/google-gemini/gemini-skills"
+      "credits": [
+        {
+          "label": "google-gemini/gemini-skills",
+          "url": "https://github.com/google-gemini/gemini-skills"
+        }
+      ]
     },
     {
       "name": "gemini-embeddings-rag",
       "category": "Gemini & AI Development",
       "description": "Build RAG pipelines with Gemini embeddings, vector stores, File Search stores, and grounded citations.",
       "local_path": "skills/gemini-embeddings-rag/SKILL.md",
-      "upstream_repo": "https://github.com/google-gemini/gemini-skills"
+      "credits": [
+        {
+          "label": "google-gemini/gemini-skills",
+          "url": "https://github.com/google-gemini/gemini-skills"
+        }
+      ]
     },
     {
       "name": "gemini-live-api-dev",
       "category": "Gemini & AI Development",
       "description": "Build real-time, bidirectional audio, video, and text streaming apps with the Gemini Live API.",
       "local_path": "skills/gemini-live-api-dev/SKILL.md",
-      "upstream_repo": "https://github.com/google-gemini/gemini-skills"
+      "credits": [
+        {
+          "label": "google-gemini/gemini-skills",
+          "url": "https://github.com/google-gemini/gemini-skills"
+        }
+      ]
     },
     {
       "name": "gemini-omni-flash-api",
       "category": "Gemini & AI Development",
       "description": "Build generative video workflows with Gemini Omni 1.1 Flash using the Interactions API.",
       "local_path": "skills/gemini-omni-flash-api/SKILL.md",
-      "upstream_repo": "https://github.com/google-gemini/gemini-skills"
+      "credits": [
+        {
+          "label": "google-gemini/gemini-skills",
+          "url": "https://github.com/google-gemini/gemini-skills"
+        }
+      ]
     },
     {
       "name": "genie-4-live-world",
       "category": "Gemini & AI Development",
       "description": "Build real-time interactive 3D and video world generation and simulation apps with Genie 4.",
       "local_path": "skills/genie-4-live-world/SKILL.md",
-      "upstream_repo": "https://github.com/google-gemini/gemini-skills"
+      "credits": [
+        {
+          "label": "google-gemini/gemini-skills",
+          "url": "https://github.com/google-gemini/gemini-skills"
+        }
+      ]
+    },
+    {
+      "name": "image-generation",
+      "category": "UI/UX, Design, Media, Data Viz & Games",
+      "description": "Model-agnostic skill for generating and iteratively editing high-quality images, UI/product mockups, social media assets, and photorealistic scenes.",
+      "local_path": "skills/image-generation/SKILL.md",
+      "credits": [
+        {
+          "label": "ahmedraza28/image-generation-skill",
+          "url": "https://github.com/ahmedraza28/image-generation-skill"
+        },
+        {
+          "label": "openai/skills",
+          "url": "https://github.com/openai/skills"
+        },
+        {
+          "label": "jezweb/claude-skills",
+          "url": "https://github.com/jezweb/claude-skills"
+        }
+      ]
     },
     {
       "name": "ui-ux-pro-max",
-      "category": "UI/UX, Design, Data Viz & Games",
+      "category": "UI/UX, Design, Media, Data Viz & Games",
       "description": "UI/UX design intelligence covering 50 styles, 21 palettes, 50 font pairings, 20 charts, and 9 frontend stacks.",
       "local_path": "skills/ui-ux-pro-max/SKILL.md",
-      "upstream_repo": null
+      "credits": []
     },
     {
       "name": "gemini-frontend-design",
-      "category": "UI/UX, Design, Data Viz & Games",
+      "category": "UI/UX, Design, Media, Data Viz & Games",
       "description": "Design and build polished websites and web apps covering layout, color, typography, custom imagery, and motion.",
       "local_path": "skills/gemini-frontend-design/SKILL.md",
-      "upstream_repo": "https://github.com/google-gemini/demolab"
+      "credits": [
+        {
+          "label": "google-gemini/demolab",
+          "url": "https://github.com/google-gemini/demolab"
+        }
+      ]
     },
     {
       "name": "design-system",
-      "category": "UI/UX, Design, Data Viz & Games",
+      "category": "UI/UX, Design, Media, Data Viz & Games",
       "description": "Audit design systems for consistency, document UI components, and design new patterns and tokens.",
       "local_path": "skills/design-system/SKILL.md",
-      "upstream_repo": null
+      "credits": []
     },
     {
       "name": "design-critique",
-      "category": "UI/UX, Design, Data Viz & Games",
+      "category": "UI/UX, Design, Media, Data Viz & Games",
       "description": "Structured design feedback across first impression, usability, visual hierarchy, consistency, and accessibility.",
       "local_path": "skills/design-critique/SKILL.md",
-      "upstream_repo": null
+      "credits": []
     },
     {
       "name": "design-qa",
-      "category": "UI/UX, Design, Data Viz & Games",
+      "category": "UI/UX, Design, Media, Data Viz & Games",
       "description": "Audit a rendered UI implementation against its source design (mockup, screenshot, Figma frame) before handoff.",
       "local_path": "skills/design-qa/SKILL.md",
-      "upstream_repo": "https://github.com/openai/plugins"
+      "credits": [
+        {
+          "label": "openai/plugins",
+          "url": "https://github.com/openai/plugins"
+        }
+      ]
     },
     {
       "name": "data-visualization",
-      "category": "UI/UX, Design, Data Viz & Games",
+      "category": "UI/UX, Design, Media, Data Viz & Games",
       "description": "Plan, design, critique, and build clear web data visualizations, charts, dashboards, maps, and visual stories.",
       "local_path": "skills/data-visualization/SKILL.md",
-      "upstream_repo": "https://github.com/openai/plugins"
+      "credits": [
+        {
+          "label": "openai/plugins",
+          "url": "https://github.com/openai/plugins"
+        }
+      ]
     },
     {
       "name": "statistical-and-uncertainty-visualization",
-      "category": "UI/UX, Design, Data Viz & Games",
+      "category": "UI/UX, Design, Media, Data Viz & Games",
       "description": "Design statistically honest and uncertainty-aware charts for distributions, intervals, sample sizes, and variance.",
       "local_path": "skills/statistical-and-uncertainty-visualization/SKILL.md",
-      "upstream_repo": "https://github.com/openai/plugins"
+      "credits": [
+        {
+          "label": "openai/plugins",
+          "url": "https://github.com/openai/plugins"
+        }
+      ]
     },
     {
       "name": "game-studio",
-      "category": "UI/UX, Design, Data Viz & Games",
+      "category": "UI/UX, Design, Media, Data Viz & Games",
       "description": "Plan architecture, select stacks (Phaser, Three.js, R3F, WebGL), and design workflows for browser 2D and 3D games.",
       "local_path": "skills/game-studio/SKILL.md",
-      "upstream_repo": "https://github.com/openai/plugins"
+      "credits": [
+        {
+          "label": "openai/plugins",
+          "url": "https://github.com/openai/plugins"
+        }
+      ]
     },
     {
       "name": "second-brain-vault-architect",
       "category": "Documents, Research, Learning & Vault",
       "description": "Manage, audit, expand, de-entangle, and synchronize the Second Brain Obsidian engineering vault.",
       "local_path": "skills/second-brain-vault-architect/SKILL.md",
-      "upstream_repo": null
+      "credits": []
     },
     {
       "name": "learn",
       "category": "Documents, Research, Learning & Vault",
       "description": "Adaptive tutoring and learning mode using one-step-at-a-time scaffolding, worked examples, and active recall.",
       "local_path": "skills/learn/SKILL.md",
-      "upstream_repo": null
+      "credits": []
     },
     {
       "name": "deep-research",
       "category": "Documents, Research, Learning & Vault",
       "description": "Multi-source research and synthesis into comprehensive narrative reports.",
       "local_path": "skills/deep-research/SKILL.md",
-      "upstream_repo": null
+      "credits": []
     },
     {
       "name": "bright-data",
       "category": "Documents, Research, Learning & Vault",
       "description": "Bright Data web infrastructure suite covering web scraping, SERPs, proxies, structured data feeds, and web intelligence.",
       "local_path": "skills/bright-data/SKILL.md",
-      "upstream_repo": null
+      "credits": []
     },
     {
       "name": "docx",
       "category": "Documents, Research, Learning & Vault",
       "description": "Create, read, edit, and manipulate Word (.docx) documents with formatting, tracked changes, and XML workflows.",
       "local_path": "skills/docx/SKILL.md",
-      "upstream_repo": null
+      "credits": []
     },
     {
       "name": "pdf-viewer",
       "category": "Documents, Research, Learning & Vault",
       "description": "Interactively view, annotate, fill forms, stamp approvals, and sign PDFs in a live viewer.",
       "local_path": "skills/pdf-viewer/SKILL.md",
-      "upstream_repo": null
+      "credits": []
     },
     {
       "name": "generate-fresh-ideas",
       "category": "Documents, Research, Learning & Vault",
       "description": "Generate 5 derivative content ideas from any source material through fixed creative lenses.",
       "local_path": "skills/generate-fresh-ideas/SKILL.md",
-      "upstream_repo": null
+      "credits": []
     },
     {
       "name": "get-more-perspectives",
       "category": "Documents, Research, Learning & Vault",
       "description": "Get 3\u20135 distinct viewpoints before committing to a decision.",
       "local_path": "skills/get-more-perspectives/SKILL.md",
-      "upstream_repo": null
+      "credits": []
     },
     {
       "name": "using-superpowers",
       "category": "Skills Meta-Workflows",
       "description": "Establish how to find, prioritize, and invoke relevant skills at the start of a conversation.",
       "local_path": "skills/using-superpowers/SKILL.md",
-      "upstream_repo": "https://github.com/obra/superpowers"
+      "credits": [
+        {
+          "label": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ]
     },
     {
       "name": "writing-skills",
       "category": "Skills Meta-Workflows",
       "description": "Author, structure, and test new agent skills following TDD and best practices.",
       "local_path": "skills/writing-skills/SKILL.md",
-      "upstream_repo": "https://github.com/obra/superpowers"
+      "credits": [
+        {
+          "label": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ]
     },
     {
       "name": "diagnosing-superpowers",
       "category": "Skills Meta-Workflows",
       "description": "Diagnose what went wrong in a Superpowers workflow session using concrete evidence.",
       "local_path": "skills/diagnosing-superpowers/SKILL.md",
-      "upstream_repo": "https://github.com/obra/superpowers"
+      "credits": [
+        {
+          "label": "obra/superpowers",
+          "url": "https://github.com/obra/superpowers"
+        }
+      ]
     }
   ]
 }
